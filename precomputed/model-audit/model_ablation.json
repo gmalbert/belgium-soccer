@@ -57,7 +57,7 @@
         "brier_score": 0.6297486338644694,
         "calibration_error": 0.03097207508074718,
         "draw_recall": 0.10344827586206896,
-        "mean_confidence": 0.4997335913807315,
+        "mean_confidence": 0.4997335913807314,
         "decisive_lean_rate": 0.28888888888888886
       }
     },
