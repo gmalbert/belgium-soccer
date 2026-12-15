@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T22:39:30.745596+00:00",
-  "source_revision": "880deeb759c4f73a18e613770603121fa79bcc90",
+  "generated_at": "2026-12-15T00:20:48.349244+00:00",
+  "source_revision": "6903dc26c7f77329d14d36183703d7da73854dc4",
   "league": {
     "key": "belgium",
     "display_name": "Belgian Pro League",
@@ -19,33 +19,33 @@
   "pages": {
     "overview": {
       "url": "/data/overview.json",
-      "bytes": 5503,
-      "sha256": "607ec6e94128527f07d8cf605c7b8a224dbc6a0254b446e72fee5dae7969ab73"
+      "bytes": 5905,
+      "sha256": "db075cc8764bb79ba5f175c38f8daedfff19c1e639f931265534b87f4621670f"
     },
     "predictions": {
       "url": "/data/predictions.json",
-      "bytes": 55496,
-      "sha256": "58e9954a6f9090b0adfb4404c64cd8b7cb3d28ffc2116f998ad47a87d68fe7ac"
+      "bytes": 59573,
+      "sha256": "4af4070fa4d8f77b5471ffc817331c71bd12c1675a4641fdc110ff2af67f8a42"
     },
     "standings": {
       "url": "/data/standings.json",
-      "bytes": 2734,
-      "sha256": "35690c17ba34ad46ef2f24126ea0ae3b783e8179ddeb7c9588a824be1996ece5"
+      "bytes": 2736,
+      "sha256": "254552a1c08aef7c5feda307d41976e62344ff1418b77360f77336f3c5c07379"
     },
     "statistics": {
       "url": "/data/statistics.json",
       "bytes": 779,
-      "sha256": "2b2473cdb3f9732778a270cf72d5f7032e0f9fef90b557de52c9557edc8c2bb4"
+      "sha256": "9f646c7bb6e7d3baa1959512561fffe40ac7887921b57322a96a4f65987c9e6c"
     },
     "model-lab": {
       "url": "/data/model-lab.json",
-      "bytes": 2452,
-      "sha256": "3b658788f795d911d1ba5f3ece6a4c1c54209aa1441c2e49f44934b09032821a"
+      "bytes": 2447,
+      "sha256": "32f7ab76eae6e1d29ae989b4962b2f0ef00f56008163990021a896e7671d6a5f"
     },
     "raw-data": {
       "url": "/data/raw-data.json",
-      "bytes": 551,
-      "sha256": "d8aa7223df2da1ceeac7bc5bcc9b79bcc82bf0cfd4d704a8dab85a190be68723"
+      "bytes": 627,
+      "sha256": "ea01a1479721e88bc29b605c6f9f08c7b08898389885ec57d2097d5bd4a65855"
     },
     "teams": {
       "url": "/data/teams.json",
