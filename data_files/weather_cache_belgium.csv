@@ -8,12 +8,12 @@ Temperature,Humidity,WindSpeed,Precipitation,WeatherCondition,WeatherDescription
 8.473999977111816,87.0,2.4000000953674316,0.0,Light drizzle,Light drizzle,St. Truiden_2026-12-20,St. Truiden
 8.571499824523926,86.0,2.700000047683716,0.0,Light drizzle,Light drizzle,St. Gilloise_2026-12-20,St. Gilloise
 7.888999938964844,92.0,2.0,0.0,Light drizzle,Light drizzle,Westerlo_2026-12-20,Westerlo
-10.165499687194824,80.0,5.0,0.0,Overcast,Overcast,Club Brugge_2026-12-26,Club Brugge
-10.737000465393066,81.0,5.300000190734863,0.0,Overcast,Overcast,Kortrijk_2026-12-26,Kortrijk
-11.514999389648438,76.0,5.099999904632568,0.0,Overcast,Overcast,Leuven_2026-12-26,Leuven
-10.259000778198242,80.0,5.400000095367432,0.0,Overcast,Overcast,RAAL La Louviere_2026-12-26,RAAL La Louviere
-11.011000633239746,81.0,4.800000190734863,0.0,Overcast,Overcast,Standard_2026-12-26,Standard
-7.001999855041504,84.40690612792969,3.070016384124756,0.0,Moderate drizzle,Moderate drizzle,Anderlecht_2026-12-27,Anderlecht
-6.923999786376953,76.75602722167969,3.1484124660491943,0.0,Moderate drizzle,Moderate drizzle,Genk_2026-12-27,Genk
-7.426000118255615,80.14507293701172,3.008321762084961,0.0,Moderate drizzle,Moderate drizzle,Gent_2026-12-27,Gent
-7.66949987411499,79.62083435058594,2.8398942947387695,0.0,Moderate drizzle,Moderate drizzle,Mechelen_2026-12-27,Mechelen
+10.26550006866455,83.0,5.599999904632568,0.0,Slight rain,Slight rain,Club Brugge_2026-12-26,Club Brugge
+10.487000465393066,83.0,6.5,0.0,Slight rain,Slight rain,Kortrijk_2026-12-26,Kortrijk
+11.114999771118164,81.0,5.699999809265137,0.0,Moderate drizzle,Moderate drizzle,Leuven_2026-12-26,Leuven
+10.059000015258789,82.0,7.0,0.0,Slight rain,Slight rain,RAAL La Louviere_2026-12-26,RAAL La Louviere
+10.261000633239746,84.0,5.400000095367432,0.0,Light drizzle,Light drizzle,Standard_2026-12-26,Standard
+7.815500259399414,81.0,4.300000190734863,0.0,Light drizzle,Light drizzle,Anderlecht_2026-12-27,Anderlecht
+7.289000034332275,81.0,4.199999809265137,0.0,Slight rain,Slight rain,Genk_2026-12-27,Genk
+8.280500411987305,79.0,4.099999904632568,0.0,Overcast,Overcast,Gent_2026-12-27,Gent
+8.156499862670898,81.0,4.0,0.0,Dense drizzle,Dense drizzle,Mechelen_2026-12-27,Mechelen
