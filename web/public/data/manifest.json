@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T14:57:56.214291+00:00",
-  "source_revision": "7680a98c8908802fe3dea5f08dfe9634b897704a",
+  "generated_at": "2026-12-26T14:21:49.502007+00:00",
+  "source_revision": "3343404ed6f143ae9198172c4cfd738cdd3583c1",
   "league": {
     "key": "belgium",
     "display_name": "Belgian Pro League",
@@ -19,13 +19,13 @@
   "pages": {
     "overview": {
       "url": "/data/overview.json",
-      "bytes": 6294,
-      "sha256": "8e175c2826496d59a20c143ebe48c8e194320e70f08ae7aa60af1fa906282e4d"
+      "bytes": 6296,
+      "sha256": "203fa9b17fa96c8d1336a4e0710088c320437f2421da8b98932b3b0134743763"
     },
     "predictions": {
       "url": "/data/predictions.json",
-      "bytes": 62975,
-      "sha256": "5dfe331f2180b414f5fb2e32f0e891e87106f9b910300efc84b31cf99f556570"
+      "bytes": 62977,
+      "sha256": "28812bb494635a518a9f784f79b3efee6c1c12b9bdfe4c19c8b429e1bb1a3471"
     },
     "standings": {
       "url": "/data/standings.json",
@@ -39,13 +39,13 @@
     },
     "model-lab": {
       "url": "/data/model-lab.json",
-      "bytes": 2410,
-      "sha256": "5b16b0d44145ee3a429520d1f033bd44e49e4d1e63d0ea0ff72ab5758dfea7fe"
+      "bytes": 2409,
+      "sha256": "fd2923f188a747a63e19d0679ebd989fd29ad773060ad54203e0c7a0889760b8"
     },
     "raw-data": {
       "url": "/data/raw-data.json",
       "bytes": 627,
-      "sha256": "fda484db577df4a1d62ce0991a8fda46eb7ee141326f27766fa8e9f5e5601812"
+      "sha256": "d23bc124461b693883e1483eed0f12a55c28af512cab4f51e19f97689eba71ba"
     },
     "teams": {
       "url": "/data/teams.json",
