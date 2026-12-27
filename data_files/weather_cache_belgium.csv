@@ -14,6 +14,6 @@ Temperature,Humidity,WindSpeed,Precipitation,WeatherCondition,WeatherDescription
 9.009000778198242,89.0,7.0,0.0,Slight rain,Slight rain,RAAL La Louviere_2026-12-26,RAAL La Louviere
 9.461000442504883,87.0,6.0,0.0,Slight rain,Slight rain,Standard_2026-12-26,Standard
 7.415500164031982,79.0,4.0,0.0,Overcast,Overcast,Anderlecht_2026-12-27,Anderlecht
-6.988999843597412,78.0,4.300000190734863,0.0,Moderate drizzle,Moderate drizzle,Genk_2026-12-27,Genk
-8.130499839782715,76.0,3.5,0.0,Overcast,Overcast,Gent_2026-12-27,Gent
-7.606499671936035,79.0,3.700000047683716,0.0,Light drizzle,Light drizzle,Mechelen_2026-12-27,Mechelen
+7.738999843597412,85.0,3.299999952316284,0.0,Moderate drizzle,Moderate drizzle,Genk_2026-12-27,Genk
+8.330500602722168,84.0,3.4000000953674316,0.0,Overcast,Overcast,Gent_2026-12-27,Gent
+8.156499862670898,85.0,3.5999999046325684,0.0,Overcast,Overcast,Mechelen_2026-12-27,Mechelen
